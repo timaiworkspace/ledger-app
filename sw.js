@@ -1,5 +1,5 @@
 // 所有檔案都存在手機，離線可開；不傳送任何記帳資料
-const C = 'ledger-phone-10', F = ['./', './manifest.json', './icon5.png'];
+const C = 'ledger-phone-11', F = ['./', './manifest.json', './icon5.png'];
 // cache:'reload'＝一定向網站拿最新檔，不用 iPhone 暫存的舊檔
 self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.open(C).then(c => c.addAll(F.map(u => new Request(u, { cache: 'reload' }))))) });
 self.addEventListener('activate', e => e.waitUntil((async () => {
